@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="robots" content="noindex, nofollow">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>消火の道具</title>
+<title>設備の道具</title>
 <style>
   :root { --ji: #1f2933; --usui: #5b6770; --waku: #c5ccd3; --shita: #f4f6f8; --ao: #1d5fa8; --ki: #8a5a00; }
   * { box-sizing: border-box; }
@@ -36,13 +36,13 @@
 </head>
 <body>
 <header>
-  <span class="na" id="modoru" title="はじめの画面に戻る">消火の道具</span>
+  <span class="na" id="modoru" title="はじめの画面に戻る">設備の道具</span>
   <nav id="nav"></nav>
   <span class="chiisai">ファイルは、この PC のブラウザの中で読むだけです。どこにも送りません。 作った日: 2026-12-03</span>
 </header>
 <div id="tameshi" hidden></div>
 <div id="hajime">
-  <h1>消火の道具</h1>
+  <h1>設備の道具</h1>
   <p>使う道具を選んでください。上のボタンで、いつでも切りかえられます(切りかえても、置いたファイルと結果は残ります)。</p>
   <p style="color: var(--usui); font-size: 13px;">どの道具も、AI を使わない計算です。ネットにつながっていなくても動きます。印刷は、それぞれの道具の中の「印刷する」を押してください。</p>
   <div class="narabi" id="narabi"></div>
@@ -77,11 +77,11 @@
     }
     Object.keys(hiraita).forEach(function (k) { hiraita[k].hidden = (k !== id); });
     ima = id; nuru();
-    document.title = '消火の道具 - ' + d.na;
+    document.title = '設備の道具 - ' + d.na;
     try { localStorage.setItem('shouka-dougu-ima', id); } catch (e) { /* 覚えられなくても動く */ }
   }
   function modoru() {
-    document.getElementById('hajime').hidden = false; document.getElementById('waku').hidden = true; ima = ''; nuru(); document.title = '消火の道具';
+    document.getElementById('hajime').hidden = false; document.getElementById('waku').hidden = true; ima = ''; nuru(); document.title = '設備の道具';
     try { localStorage.removeItem('shouka-dougu-ima'); } catch (e) { /* 何もしない */ }
   }
   function nuru() { Array.prototype.forEach.call(document.querySelectorAll('#nav button'), function (b) { b.classList.toggle('ima', b.getAttribute('data-id') === ima); }); }
